@@ -20,3 +20,8 @@ vendor/bin/phpunit                   # the unit tests
 - <Railway | Render> builds the `Dockerfile` and deploys `main` only after the CI checks are green
   (Railway: *Wait for CI* · Render: *Auto-Deploy: After CI Checks Pass*).
 - `/api/health.php` shows which commit is live.
+
+
+## Red run (not deployed).
+
+- https://github.com/farisomanovicburch/web-lab13-currency/actions/runs/52772538661
