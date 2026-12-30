@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/farisomanovicburch/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://<your-app>.up.railway.app   <!-- or https://<your-app>.onrender.com -->
+**Live:** https://web-lab13-currency-production.up.railway.app/   <!-- or https://<your-app>.onrender.com -->
 
 One or two sentences: what the app shows and which public API it uses.
 
