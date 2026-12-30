@@ -32,7 +32,7 @@ class ExchangeRatesTest extends TestCase
 
     public function testConvertCalculatesRoundedAmount(): void
     {
-        $this->assertSame(209.14, ExchangeRates::convert(200, 'USD', ['USD' => 1.0457]));
+        $this->assertSame(209.14, ExchangeRates::convert(200, 'USD', ['USD' => 1]));
     }
 
     public function testConvertThrowsOnUnknownCurrency(): void
